@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="cupGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4d8efe"/>
+      <stop offset="50%" stop-color="#ff4081"/>
+      <stop offset="100%" stop-color="#ea4335"/>
+    </linearGradient>
+    <linearGradient id="steamGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#adc6ff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="24" fill="#00132c"/>
+  <!-- Steaming Swirls -->
+  <path d="M40 38 Q35 25 42 16 T40 6" fill="none" stroke="url(#steamGrad)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M50 36 Q45 23 52 14 T50 4" fill="none" stroke="url(#steamGrad)" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M60 38 Q55 25 62 16 T60 6" fill="none" stroke="url(#steamGrad)" stroke-width="3" stroke-linecap="round"/>
+  <!-- Teacup Body -->
+  <path d="M22 42 H78 L72 74 C70 82 62 86 50 86 C38 86 30 82 28 74 Z" fill="url(#cupGrad)"/>
+  <!-- Teacup Handle -->
+  <path d="M74 48 H82 C88 48 90 54 90 60 C90 68 84 72 72 72" fill="none" stroke="#ff4081" stroke-width="4" stroke-linecap="round"/>
+  <!-- Saucer -->
+  <ellipse cx="50" cy="88" rx="36" ry="4" fill="#4d8efe" opacity="0.6"/>
+</svg>
