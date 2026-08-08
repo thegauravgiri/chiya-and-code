@@ -444,4 +444,22 @@ document.addEventListener('DOMContentLoaded', () => {
       document.getElementById('learning-tracks')?.scrollIntoView({ behavior: 'smooth' });
     });
   }
+
+  // Skills Boost Form buttons sound & toast
+  const navFormBtn = document.getElementById('nav-skills-boost-cta');
+  if (navFormBtn) {
+    navFormBtn.addEventListener('click', () => {
+      sfx.playClick();
+      showToast('Opening Skills Boost access form (Submit your email for free lab credits!)', 'mail');
+    });
+  }
+
+  const heroRegBtn = document.getElementById('hero-register-cta');
+  if (heroRegBtn) {
+    heroRegBtn.addEventListener('click', () => {
+      sfx.playClick();
+      showToast('Opening Skills Boost access form...', 'mail');
+    });
+  }
 });
+
