@@ -335,6 +335,84 @@ img {
   gap: 12px;
 }
 
+/* Highlighted Skills Boost Form Button */
+.nav-skills-boost-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, rgba(77, 142, 254, 0.2) 0%, rgba(255, 64, 129, 0.2) 100%);
+  border: 1px solid rgba(173, 198, 255, 0.5);
+  color: #ffffff;
+  padding: 7px 16px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  box-shadow: 0 0 16px rgba(77, 142, 254, 0.3);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: navCtaPulse 3.5s infinite ease-in-out;
+}
+
+@keyframes navCtaPulse {
+  0%, 100% {
+    box-shadow: 0 0 14px rgba(77, 142, 254, 0.25), 0 0 4px rgba(255, 64, 129, 0.2);
+    border-color: rgba(173, 198, 255, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 24px rgba(77, 142, 254, 0.55), 0 0 12px rgba(255, 64, 129, 0.4);
+    border-color: rgba(255, 64, 129, 0.7);
+    transform: translateY(-1px);
+  }
+}
+
+.nav-skills-boost-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent);
+  transition: 0.6s;
+}
+
+.nav-skills-boost-btn:hover::before {
+  left: 100%;
+}
+
+.nav-skills-boost-btn:hover {
+  background: linear-gradient(135deg, rgba(77, 142, 254, 0.35) 0%, rgba(255, 64, 129, 0.35) 100%);
+  border-color: var(--color-primary);
+  box-shadow: 0 0 25px rgba(77, 142, 254, 0.6);
+  transform: translateY(-2px) scale(1.02);
+  color: #ffffff;
+}
+
+.nav-skills-boost-btn .pulse-dot {
+  width: 7px;
+  height: 7px;
+  background-color: var(--color-arcade-green);
+  border-radius: var(--radius-full);
+  box-shadow: 0 0 8px var(--color-arcade-green);
+  animation: pulseDot 1.8s infinite ease-in-out;
+}
+
+.nav-skills-boost-btn .btn-badge-tag {
+  background: rgba(255, 64, 129, 0.25);
+  color: var(--color-arcade-pink);
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  border-radius: var(--radius-full);
+  letter-spacing: 0.04em;
+  border: 1px solid rgba(255, 64, 129, 0.4);
+}
+
 .arcade-status-pill {
   display: inline-flex;
   align-items: center;
@@ -425,6 +503,29 @@ img {
   padding: 10px 0;
   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
+
+.mobile-skills-boost-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: linear-gradient(135deg, var(--color-primary-container) 0%, #ff4081 100%);
+  color: #ffffff;
+  padding: 12px 20px;
+  border-radius: var(--radius-lg);
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  box-shadow: 0 0 20px rgba(77, 142, 254, 0.4);
+  margin-bottom: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.mobile-skills-boost-cta:hover {
+  filter: brightness(1.1);
+  box-shadow: 0 0 30px rgba(255, 64, 129, 0.6);
+}
+
 
 /* ==========================================================================
    Hero Section
