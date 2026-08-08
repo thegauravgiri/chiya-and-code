@@ -1,11 +1,14 @@
 <!DOCTYPE html>
 <html class="dark" lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chiya and Code | GDG Kathmandu Arcade 2026</title>
-  <meta name="description" content="Chiya and Code - Learn Google Cloud, Data Science, Machine Learning, and Generative AI while sipping authentic Nepali Chiya. Gamified cloud arcade by GDG Kathmandu.">
-  <meta name="keywords" content="Chiya and Code, GDG Kathmandu, Google Cloud, Qwiklabs, Skills Boost, BigQuery, Vertex AI, Gemini AI, Machine Learning Nepal">
+  <meta name="description"
+    content="Chiya and Code - Learn Google Cloud, Data Science, Machine Learning, and Generative AI while sipping authentic Nepali Chiya. Gamified cloud arcade by GDG Kathmandu.">
+  <meta name="keywords"
+    content="Chiya and Code, GDG Kathmandu, Google Cloud, Qwiklabs, Skills Boost, BigQuery, Vertex AI, Gemini AI, Machine Learning Nepal">
   <meta name="theme-color" content="#00132c">
 
   <!-- Favicon -->
@@ -15,20 +18,25 @@
   <!-- Open Graph / Meta -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Chiya and Code - GDG Kathmandu Cloud Arcade">
-  <meta property="og:description" content="Master Google Cloud, AI, and Big Data in a gamified cloud arcade experience by GDG Kathmandu.">
+  <meta property="og:description"
+    content="Master Google Cloud, AI, and Big Data in a gamified cloud arcade experience by GDG Kathmandu.">
   <meta property="og:image" content="assets/hero-chiya.png">
 
   <!-- Google Fonts: Plus Jakarta Sans & Hanken Grotesk -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
-  
+  <link
+    href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+    rel="stylesheet">
+
   <!-- Material Symbols Outlined -->
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet">
 
   <!-- Main Stylesheet -->
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
   <!-- Ambient Particle & Steam Canvas -->
   <canvas id="ambient-canvas"></canvas>
@@ -49,20 +57,22 @@
       <!-- Desktop Links -->
       <div class="nav-links">
         <a href="#learning-tracks" class="nav-link active" id="nav-link-labs">Labs</a>
-        <a href="https://gdg.community.dev/gdg-kathmandu/" target="_blank" rel="noopener noreferrer" class="nav-link" id="nav-link-gdg">GDG Kathmandu</a>
+        <a href="https://gdg.community.dev/gdg-kathmandu/" target="_blank" rel="noopener noreferrer" class="nav-link"
+          id="nav-link-gdg">GDG Kathmandu</a>
       </div>
 
       <!-- Right Nav Actions -->
       <div class="nav-actions">
         <!-- Highlighted Skills Boost Form Access -->
-        <a href="https://forms.gle/ZCfAkgHRox2YrLuV9" target="_blank" rel="noopener noreferrer" class="nav-skills-boost-btn" id="nav-skills-boost-cta" title="Submit your email for free Google Cloud Skills Boost lab access">
-          <span class="pulse-dot"></span>
+        <a href="https://forms.gle/ZCfAkgHRox2YrLuV9" target="_blank" rel="noopener noreferrer"
+          class="nav-skills-boost-btn" id="nav-skills-boost-cta"
+          title="Submit your email for free Google Cloud Skills Boost lab access">
           <span>Get Free Lab Access</span>
-          <span class="btn-badge-tag">100% Free</span>
           <span class="material-symbols-outlined" style="font-size: 15px;">open_in_new</span>
         </a>
 
-        <button class="sound-toggle-btn" id="sound-toggle-btn" aria-label="Toggle sound effects" title="Arcade Sound FX">
+        <button class="sound-toggle-btn" id="sound-toggle-btn" aria-label="Toggle sound effects"
+          title="Arcade Sound FX">
           <span class="material-symbols-outlined" id="sound-icon">volume_up</span>
         </button>
 
@@ -75,12 +85,14 @@
 
   <!-- Mobile Drawer -->
   <div class="mobile-nav-drawer" id="mobile-nav-drawer">
-    <a href="https://forms.gle/ZCfAkgHRox2YrLuV9" target="_blank" rel="noopener noreferrer" class="mobile-skills-boost-cta">
+    <a href="https://forms.gle/ZCfAkgHRox2YrLuV9" target="_blank" rel="noopener noreferrer"
+      class="mobile-skills-boost-cta">
       <span class="material-symbols-outlined icon-filled" style="font-size: 20px;">card_giftcard</span>
       <span>Get Free Skills Boost Access (Submit Email)</span>
     </a>
     <a href="#learning-tracks" class="nav-link">☕ Learning Tracks</a>
-    <a href="https://gdg.community.dev/gdg-kathmandu/" target="_blank" rel="noopener noreferrer" class="nav-link">🌐 Join GDG Kathmandu</a>
+    <a href="https://gdg.community.dev/gdg-kathmandu/" target="_blank" rel="noopener noreferrer" class="nav-link">🌐
+      Join GDG Kathmandu</a>
   </div>
 
   <!-- Main Content Area -->
@@ -89,7 +101,9 @@
     <section class="hero-section" id="hero">
       <!-- Background Cybernetic Artwork & Gradients -->
       <div class="hero-bg-layer">
-        <img class="hero-bg-image" src="assets/hero-chiya.png" alt="Futuristic steaming Chiya cup with glowing cloud computing icons and neural connections" width="1024" height="1024">
+        <img class="hero-bg-image" src="assets/hero-chiya.png"
+          alt="Futuristic steaming Chiya cup with glowing cloud computing icons and neural connections" width="1024"
+          height="1024">
         <div class="hero-bg-gradient"></div>
       </div>
 
@@ -110,7 +124,8 @@
         </h1>
 
         <p class="hero-subtitle">
-          Sip authentic Nepali Chiya while conquering Google Cloud, Big Data, Machine Learning, and Generative AI arcade quests.
+          Sip authentic Nepali Chiya while conquering Google Cloud, Big Data, Machine Learning, and Generative AI arcade
+          quests.
         </p>
 
         <div class="hero-actions">
@@ -118,35 +133,14 @@
             <span class="material-symbols-outlined icon-filled">play_arrow</span>
             Start Learning
           </a>
-          <a href="https://forms.gle/ZCfAkgHRox2YrLuV9" target="_blank" rel="noopener noreferrer" class="btn-ghost-cta" id="hero-register-cta">
+          <a href="https://forms.gle/ZCfAkgHRox2YrLuV9" target="_blank" rel="noopener noreferrer" class="btn-ghost-cta"
+            id="hero-register-cta">
             <span class="material-symbols-outlined icon-filled" style="color: var(--color-secondary);">how_to_reg</span>
             Claim Free Lab Access
           </a>
         </div>
       </div>
     </section>
-
-    <!-- Stats Ribbon -->
-    <div class="stats-ribbon">
-      <div class="stats-grid">
-        <div class="stat-item">
-          <div class="stat-number blue">4</div>
-          <div class="stat-label">Cloud Learning Tracks</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-number yellow">500+</div>
-          <div class="stat-label">Nepalese Devs Trained</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-number red">100%</div>
-          <div class="stat-label">Free Skills Boost Access</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-number pink">4</div>
-          <div class="stat-label">Exclusive Digital Badges</div>
-        </div>
-      </div>
-    </div>
 
     <!-- Learning Tracks Grid Section -->
     <section class="tracks-section" id="learning-tracks">
@@ -182,7 +176,7 @@
               <div class="level-badge badge-intro">
                 Introductory
               </div>
-              <span class="material-symbols-outlined card-category-icon">cloud</span>
+              <span class="material-symbols-outlined card-category-icon">smart_toy</span>
             </div>
 
             <h3 class="track-card-title">
@@ -190,17 +184,19 @@
             </h3>
 
             <p class="track-card-desc">
-              Build intelligent conversational AI agents using Dialogflow and natural language processing. Learn to create chatbots that understand user intent and deliver contextual responses.
+              Build intelligent conversational AI agents using Dialogflow CX. Master visual bot design, multi-turn flows, intent classification, entity extraction, and conditional fulfillment.
             </p>
 
             <div class="card-meta-tags">
-              <span class="meta-chip">Dialogflow</span>
-              <span class="meta-chip">NLP</span>
-              <span class="meta-chip">Chatbots</span>
+              <span class="meta-chip">Dialogflow CX</span>
+              <span class="meta-chip">Conversational AI</span>
+              <span class="meta-chip">Intents &amp; Entities</span>
+              <span class="meta-chip">Fulfillment</span>
             </div>
 
             <div class="card-actions-group">
-              <a class="btn-start-lab" href="https://www.skills.google/catalog_lab/4008" target="_blank" rel="noopener noreferrer" data-title="Conversational Agents: Bot Building Basics">
+              <a class="btn-start-lab" href="https://www.skills.google/catalog_lab/4008" target="_blank"
+                rel="noopener noreferrer" data-title="Conversational Agents: Bot Building Basics">
                 Start Lab
                 <span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
               </a>
@@ -221,7 +217,7 @@
               <div class="level-badge badge-intermediate">
                 Intermediate
               </div>
-              <span class="material-symbols-outlined card-category-icon">analytics</span>
+              <span class="material-symbols-outlined card-category-icon">psychology_alt</span>
             </div>
 
             <h3 class="track-card-title">
@@ -229,17 +225,19 @@
             </h3>
 
             <p class="track-card-desc">
-              Master the Agent Platform to build, deploy, and scale intelligent AI agents using Agent Engine. Learn to create production-ready agent workflows and orchestration.
+              Master Google Cloud's Agent Engine to build, deploy, and scale production AI agents using the Gen AI SDK, Gemini Flash models, custom function calling, and LangChain orchestration.
             </p>
 
             <div class="card-meta-tags">
               <span class="meta-chip">Agent Engine</span>
-              <span class="meta-chip">AI Agents</span>
-              <span class="meta-chip">Deployment</span>
+              <span class="meta-chip">Gemini Flash</span>
+              <span class="meta-chip">Function Calling</span>
+              <span class="meta-chip">LangChain</span>
             </div>
 
             <div class="card-actions-group">
-              <a class="btn-start-lab" href="https://www.skills.google/catalog_lab/31761" target="_blank" rel="noopener noreferrer" data-title="Build and Deploy an Agent with Agent Engine in Agent Platform">
+              <a class="btn-start-lab" href="https://www.skills.google/catalog_lab/31761" target="_blank"
+                rel="noopener noreferrer" data-title="Build and Deploy an Agent with Agent Engine in Agent Platform">
                 Start Lab
                 <span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
               </a>
@@ -268,17 +266,19 @@
             </h3>
 
             <p class="track-card-desc">
-              Train and fine-tune small language models using cutting-edge techniques from Google DeepMind. Master model architecture, training pipelines, and optimization strategies for efficient LLMs.
+              Step into the role of an AI engineer at Cymbal Chat to build and train small language models (SLMs). Implement character-level tokenizers, n-gram text generation, and sequence datasets for transformers.
             </p>
 
             <div class="card-meta-tags">
-              <span class="meta-chip">LLM Training</span>
-              <span class="meta-chip">Model Fine-tuning</span>
-              <span class="meta-chip">DeepMind</span>
+              <span class="meta-chip">Google DeepMind</span>
+              <span class="meta-chip">Small Language Models</span>
+              <span class="meta-chip">Tokenizers</span>
+              <span class="meta-chip">Transformers</span>
             </div>
 
             <div class="card-actions-group">
-              <a class="btn-start-lab" href="https://www.skills.google/catalog_lab/32599" target="_blank" rel="noopener noreferrer" data-title="Google DeepMind: Train a Small Language Model (Challenge Lab)">
+              <a class="btn-start-lab" href="https://www.skills.google/catalog_lab/32599" target="_blank"
+                rel="noopener noreferrer" data-title="Google DeepMind: Train a Small Language Model (Challenge Lab)">
                 Start Lab
                 <span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
               </a>
@@ -299,7 +299,7 @@
               <div class="level-badge badge-bonus">
                 <span class="material-symbols-outlined badge-star icon-filled">star</span> Special Topic
               </div>
-              <span class="material-symbols-outlined card-category-icon">psychology</span>
+              <span class="material-symbols-outlined card-category-icon">manage_search</span>
             </div>
 
             <h3 class="track-card-title">
@@ -307,17 +307,19 @@
             </h3>
 
             <p class="track-card-desc">
-              Create powerful search applications powered by AI agents and semantic understanding. Implement retrieval-augmented generation (RAG) and intelligent search capabilities using Google AI technologies.
+              Create powerful enterprise search engines powered by Discovery Engine and AI Applications. Ingest public websites, structured BigQuery tables, and unstructured documents with semantic RAG.
             </p>
 
             <div class="card-meta-tags">
-              <span class="meta-chip">AI Search</span>
-              <span class="meta-chip">RAG</span>
-              <span class="meta-chip">Vertex AI</span>
+              <span class="meta-chip">Agent Search</span>
+              <span class="meta-chip">Vertex AI Search</span>
+              <span class="meta-chip">Discovery Engine</span>
+              <span class="meta-chip">RAG &amp; Embeddings</span>
             </div>
 
             <div class="card-actions-group">
-              <a class="btn-start-lab" href="https://www.skills.google/catalog_lab/6725" target="_blank" rel="noopener noreferrer" data-title="Build Agent Search Apps using AI Applications">
+              <a class="btn-start-lab" href="https://www.skills.google/catalog_lab/6725" target="_blank"
+                rel="noopener noreferrer" data-title="Build Agent Search Apps using AI Applications">
                 Start Lab
                 <span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
               </a>
@@ -339,15 +341,20 @@
       <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">
         <span class="material-symbols-outlined">close</span>
       </button>
-      
+
       <div id="modal-level-badge" class="level-badge badge-intro modal-level-tag">
         Introductory
       </div>
-      
+
       <h3 class="modal-title" id="modal-title">Explore Google Cloud Fundamentals</h3>
       <p class="modal-desc" id="modal-desc">Detailed syllabus and hands-on modules.</p>
 
-      <h4 style="font-size: 14px; font-weight: 700; color: var(--color-primary); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.05em;">
+      <div class="card-meta-tags modal-tags-list" id="modal-tags-list" style="margin-bottom: 20px;">
+        <!-- Injected via script.js -->
+      </div>
+
+      <h4
+        style="font-size: 14px; font-weight: 700; color: var(--color-primary); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.05em;">
         Hands-On Lab Curriculum
       </h4>
       <ul class="modal-syllabus-list" id="modal-syllabus-list">
@@ -382,11 +389,16 @@
           <span class="footer-copyright">© 2026 GDG Kathmandu. All rights reserved. Built for developers.</span>
         </div>
         <div class="footer-links">
-          <a class="footer-link" href="https://www.instagram.com/gdg.kathmandu" target="_blank" rel="noopener noreferrer">Instagram</a>
-          <a class="footer-link" href="https://www.facebook.com/gdgkathmandu" target="_blank" rel="noopener noreferrer">Facebook</a>
-          <a class="footer-link" href="https://discord.gg/wkvuazeArl" target="_blank" rel="noopener noreferrer">Discord</a>
-          <a class="footer-link" href="https://www.linkedin.com/company/gdg-kathmandu/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="footer-link" href="https://twitter.com/gdgkathmandu" target="_blank" rel="noopener noreferrer">Twitter</a>
+          <a class="footer-link" href="https://www.instagram.com/gdg.kathmandu" target="_blank"
+            rel="noopener noreferrer">Instagram</a>
+          <a class="footer-link" href="https://www.facebook.com/gdgkathmandu" target="_blank"
+            rel="noopener noreferrer">Facebook</a>
+          <a class="footer-link" href="https://discord.gg/wkvuazeArl" target="_blank"
+            rel="noopener noreferrer">Discord</a>
+          <a class="footer-link" href="https://www.linkedin.com/company/gdg-kathmandu/" target="_blank"
+            rel="noopener noreferrer">LinkedIn</a>
+          <a class="footer-link" href="https://twitter.com/gdgkathmandu" target="_blank"
+            rel="noopener noreferrer">Twitter</a>
         </div>
       </div>
       <div class="footer-bottom-divider"></div>
@@ -400,4 +412,5 @@
   <!-- Application Logic -->
   <script src="script.js"></script>
 </body>
+
 </html>

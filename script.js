@@ -10,19 +10,21 @@ const TRACKS_DATA = [
     level: 'intro',
     levelLabel: 'Introductory',
     badgeClass: 'badge-intro',
-    icon: 'cloud',
+    icon: 'smart_toy',
     title: 'Conversational Agents: Bot Building Basics',
-    description: 'Get hands-on experience with the core infrastructure services on Google Cloud Platform. Perfect for beginners to get a solid foundation in cloud tech.',
+    description: 'Design and build conversational AI agents using Google Cloud\'s Conversational Agents (Dialogflow CX). Learn visual bot design, multi-turn conversation flows, intent classification, entity extraction, and conditional fulfillment.',
     labUrl: 'https://www.skills.google/catalog_lab/4008',
-    duration: '45 Mins',
+    duration: '35 Mins',
     points: 150,
-    badgeName: 'Masala Chai Novice',
-    tags: ['Compute Engine', 'Cloud Storage', 'IAM & Security', 'VPC Networking'],
+    badgeName: 'Masala Chai Bot Builder',
+    tags: ['Dialogflow CX', 'Conversational AI', 'Intents & Entities', 'Fulfillment Webhooks', 'State Machines'],
     syllabus: [
-      'Create and manage Compute Engine VM instances',
-      'Deploy resilient Cloud Storage buckets with multi-region replication',
-      'Configure IAM roles, service accounts, and least-privilege security',
-      'Connect cloud services via Virtual Private Cloud (VPC) subnets'
+      'Initialize Conversational Agents and configure Google Cloud project settings',
+      'Create custom intents, training phrases, and default welcome flows',
+      'Design conversation state machines with multi-turn flows and pages',
+      'Define system entities, custom entity types, and session parameters',
+      'Implement conditional branching, route transitions, and fulfillment responses',
+      'Test and debug bot conversation logic using the interactive simulator'
     ]
   },
   {
@@ -30,19 +32,21 @@ const TRACKS_DATA = [
     level: 'intermediate',
     levelLabel: 'Intermediate',
     badgeClass: 'badge-intermediate',
-    icon: 'analytics',
+    icon: 'psychology_alt',
     title: 'Build and Deploy an Agent with Agent Engine in Agent Platform',
-    description: 'Learn to clean, analyze, and visualize complex datasets using BigQuery and Vertex AI. Dive deeper into data manipulation and analytics.',
+    description: 'Build, deploy, and scale production-ready AI agents on Agent Engine using Google\'s Gen AI SDK for Python, Gemini Flash & Pro models, custom Python function calling tools, and LangChain orchestration.',
     labUrl: 'https://www.skills.google/catalog_lab/31761',
-    duration: '60 Mins',
+    duration: '45 Mins',
     points: 250,
-    badgeName: 'Karak Cloud Architect',
-    tags: ['BigQuery SQL', 'Vertex AI', 'Dataflow', 'Looker Studio'],
+    badgeName: 'Karak Agent Architect',
+    tags: ['Agent Engine', 'Gemini Flash', 'Function Calling', 'Gen AI SDK', 'LangChain', 'Agent Platform'],
     syllabus: [
-      'Query petabyte-scale datasets with optimized BigQuery SQL routines',
-      'Cleanse and stream event data using Google Cloud Dataflow',
-      'Train predictive machine learning models directly in BigQuery ML',
-      'Build executive real-time dashboards with Looker Studio'
+      'Set up Agent Platform Workbench and initialize the Gen AI SDK for Python',
+      'Configure and prompt Gemini Flash and Gemini Pro models with system instructions',
+      'Define custom Python functions and expose them as tools via Gemini Function Calling',
+      'Orchestrate multi-step reasoning workflows and agent loops using LangChain',
+      'Deploy and scale production AI agents to Google Cloud Agent Engine endpoints',
+      'Customize agent layers, memory context, and runtime execution environments'
     ]
   },
   {
@@ -52,17 +56,19 @@ const TRACKS_DATA = [
     badgeClass: 'badge-advanced',
     icon: 'model_training',
     title: 'Google DeepMind: Train a Small Language Model (Challenge Lab)',
-    description: 'Architect and deploy scalable machine learning models and pipelines for production. Emphasize building production-ready, scalable machine learning models.',
+    description: 'Step into the role of an AI engineer at Cymbal Chat to build foundational tools for training small language models (SLMs). Implement character tokenizers, baseline n-gram text generation, and sequence training pipelines.',
     labUrl: 'https://www.skills.google/catalog_lab/32599',
-    duration: '75 Mins',
+    duration: '60 Mins',
     points: 400,
-    badgeName: 'Himalayan ML Master',
-    tags: ['Kubeflow', 'Vertex Endpoints', 'TensorFlow', 'Cloud GPUs'],
+    badgeName: 'Himalayan SLM Master',
+    tags: ['Google DeepMind', 'Small Language Models', 'Tokenizers', 'N-Gram Model', 'Sequence Modeling', 'Transformers'],
     syllabus: [
-      'Architect production ML pipelines using Kubeflow and Vertex AI Pipelines',
-      'Containerize deep learning models with custom Docker training environments',
-      'Deploy scalable Vertex AI prediction endpoints with autoscaling GPUs',
-      'Implement model monitoring for feature drift and latency anomalies'
+      'Build a custom character-level tokenizer (SimpleArabicCharacterTokenizer) for Arabic text',
+      'Implement text generation from character n-gram models with random & greedy sampling modes',
+      'Design sequence segmentation algorithms with max-length constraints and overlapping windows',
+      'Create batched input-target training pairs for character-based transformer architectures',
+      'Execute end-to-end data pipeline validation in Colab Enterprise and Agent Platform',
+      'Evaluate baseline n-gram model perplexity against neural language model benchmarks'
     ]
   },
   {
@@ -70,19 +76,21 @@ const TRACKS_DATA = [
     level: 'bonus',
     levelLabel: '★ Special Topic',
     badgeClass: 'badge-bonus',
-    icon: 'psychology',
+    icon: 'manage_search',
     title: 'Build Agent Search Apps using AI Applications',
-    description: 'Unlock the power of LLMs and prompt engineering to build intelligent applications. Focus on mastering the latest LLM techniques and prompt engineering.',
+    description: 'Harness Google Cloud\'s AI Applications and Discovery Engine to build intelligent Agent Search engines. Ingest public websites, structured BigQuery datasets, and unstructured documents with semantic RAG.',
     labUrl: 'https://www.skills.google/catalog_lab/6725',
-    duration: '90 Mins',
+    duration: '45 Mins',
     points: 500,
-    badgeName: 'Cyber Chiya AI Champion',
-    tags: ['Gemini 1.5 Pro', 'Multimodal Prompting', 'Vector Search', 'Function Calling'],
+    badgeName: 'Cyber Chiya Search Champion',
+    tags: ['Agent Search', 'Vertex AI Search', 'Discovery Engine', 'RAG & Embeddings', 'Data Ingestion', 'Enterprise Search'],
     syllabus: [
-      'Master structured prompt engineering and zero-shot reasoning with Gemini',
-      'Integrate Multimodal inputs (audio, video, code) into real-time apps',
-      'Implement Retrieval-Augmented Generation (RAG) using Vertex Vector Search',
-      'Build tool-calling AI agents with Python and Google Gen AI SDK'
+      'Enable the Discovery Engine API and configure AI Applications workspace',
+      'Build and preview website search engines with targeted URL crawling rules',
+      'Ingest structured datasets from BigQuery and define searchable field schemas',
+      'Create unstructured document search apps with automated semantic chunking and RAG',
+      'Configure generative AI search summaries and customize answer presentation',
+      'Integrate Agent Search APIs with web applications for enterprise-grade retrieval'
     ]
   }
 ];
@@ -115,17 +123,17 @@ class SoundFx {
       if (this.ctx.state === 'suspended') this.ctx.resume();
       const osc = this.ctx.createOscillator();
       const gain = this.ctx.createGain();
-      
+
       osc.type = 'sine';
       osc.frequency.setValueAtTime(587.33, this.ctx.currentTime); // D5
       osc.frequency.exponentialRampToValueAtTime(880, this.ctx.currentTime + 0.05); // A5
-      
+
       gain.gain.setValueAtTime(0.12, this.ctx.currentTime);
       gain.gain.exponentialRampToValueAtTime(0.001, this.ctx.currentTime + 0.08);
-      
+
       osc.connect(gain);
       gain.connect(this.ctx.destination);
-      
+
       osc.start();
       osc.stop(this.ctx.currentTime + 0.08);
     } catch (e) {
@@ -140,24 +148,24 @@ class SoundFx {
       if (this.ctx.state === 'suspended') this.ctx.resume();
       const now = this.ctx.currentTime;
       const notes = [523.25, 659.25, 783.99, 1046.50]; // C5, E5, G5, C6
-      
+
       notes.forEach((freq, idx) => {
         const osc = this.ctx.createOscillator();
         const gain = this.ctx.createGain();
-        
+
         osc.type = 'triangle';
         osc.frequency.setValueAtTime(freq, now + idx * 0.08);
-        
+
         gain.gain.setValueAtTime(0.15, now + idx * 0.08);
         gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.08 + 0.25);
-        
+
         osc.connect(gain);
         gain.connect(this.ctx.destination);
-        
+
         osc.start(now + idx * 0.08);
         osc.stop(now + idx * 0.08 + 0.25);
       });
-    } catch (e) {}
+    } catch (e) { }
   }
 }
 
@@ -168,7 +176,7 @@ function initAmbientCanvas() {
   const canvas = document.getElementById('ambient-canvas');
   if (!canvas) return;
   const ctx = canvas.getContext('2d');
-  
+
   let width = (canvas.width = window.innerWidth);
   let height = (canvas.height = window.innerHeight);
 
@@ -192,8 +200,8 @@ function initAmbientCanvas() {
       this.speedY = Math.random() * 0.6 + 0.2;
       this.speedX = (Math.random() - 0.5) * 0.4;
       this.opacity = Math.random() * 0.5 + 0.2;
-      this.color = Math.random() > 0.6 
-        ? 'rgba(173, 198, 255,' 
+      this.color = Math.random() > 0.6
+        ? 'rgba(173, 198, 255,'
         : (Math.random() > 0.5 ? 'rgba(235, 194, 54,' : 'rgba(255, 64, 129,');
       this.steamWiggle = Math.random() * 100;
     }
@@ -239,13 +247,13 @@ function showToast(message, icon = 'check_circle') {
   const toast = document.getElementById('toast-notification');
   const toastText = document.getElementById('toast-text');
   const toastIcon = document.getElementById('toast-icon');
-  
+
   if (!toast) return;
-  
+
   toastText.textContent = message;
   toastIcon.textContent = icon;
   toast.classList.add('show');
-  
+
   setTimeout(() => {
     toast.classList.remove('show');
   }, 3500);
@@ -290,9 +298,7 @@ function openLabModal(trackId) {
   if (!track) return;
 
   const modal = document.getElementById('lab-modal');
-  const modalTitle = document.getElementById('modal-title');
-  const modalDesc = document.getElementById('modal-desc');
-  const modalLevel = document.getElementById('modal-level-badge');
+  const modalTags = document.getElementById('modal-tags-list');
   const modalSyllabus = document.getElementById('modal-syllabus-list');
   const modalLaunchBtn = document.getElementById('modal-launch-btn');
   const modalCompleteBtn = document.getElementById('modal-complete-btn');
@@ -301,7 +307,11 @@ function openLabModal(trackId) {
   modalDesc.textContent = track.description;
   modalLevel.textContent = `${track.levelLabel} • ${track.duration} • +${track.points} XP`;
   modalLevel.className = `level-badge ${track.badgeClass}`;
-  
+
+  if (modalTags && track.tags) {
+    modalTags.innerHTML = track.tags.map(t => `<span class="meta-chip">${t}</span>`).join('');
+  }
+
   modalLaunchBtn.href = track.labUrl;
 
   // Render syllabus
@@ -314,8 +324,8 @@ function openLabModal(trackId) {
 
   // Is completed
   const isCompleted = state.completedLabs.includes(track.id);
-  modalCompleteBtn.innerHTML = isCompleted 
-    ? `<span class="material-symbols-outlined">restart_alt</span> Mark Incomplete` 
+  modalCompleteBtn.innerHTML = isCompleted
+    ? `<span class="material-symbols-outlined">restart_alt</span> Mark Incomplete`
     : `<span class="material-symbols-outlined">verified</span> Mark as Completed (+${track.points} XP)`;
 
   modalCompleteBtn.onclick = () => {
